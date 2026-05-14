@@ -4,6 +4,16 @@ We're really glad to have you both here. Over the next one or two weeks, we'd lo
 
 ------------------------------------------------------------------------
 
+## **About this Project:**
+
+We would like to develop scientific unit tests for 19 Species Distribution Algorithms (some algorithms you are very familiar with already, like GLM and RF) that we use in the EcoCommons Platform.
+
+### What is a scientific unit test?
+
+Replication of the result (projection) of well cited published papers: use their species records, their environmental variables to produce a spatial projection of the species distribution, and make it as a benchmark test to test our R package. To make sure our workflow produce the same result.
+
+I have created four test for in this repo <https://github.com/EcoCommonsAustralia/EC_R_Sci_Agreement_Unit_Test>
+
 ## Start here — a little background reading
 
 Before diving into the notebooks, it's worth spending some time with this paper:
