@@ -2,7 +2,7 @@ Dear Dipto Deb and Abdul Munawar Mohammed,
 
 We're really glad to have you both here. Over the next one or two weeks, we'd love for you to get familiar with the EcoCommons platform and explore some of our species distribution modelling (SDM) work. There's no pressure to get everything perfect — this is very much an exploration. Have fun with it, and jot down any questions that come up along the way!
 
----
+------------------------------------------------------------------------
 
 ## Start here — a little background reading
 
@@ -12,7 +12,7 @@ Before diving into the notebooks, it's worth spending some time with this paper:
 
 This is a great intro to SDMs and what good modelling practice looks like. It'll make everything in the notebooks click a lot faster.
 
----
+------------------------------------------------------------------------
 
 ## Things to explore
 
@@ -22,7 +22,11 @@ Log in to the [EcoCommons platform](https://ecocommons.org.au) and spend some ti
 
 You should be able to log in to the Platform with your University account.
 
----
+![](images/clipboard-3970722637.png)
+
+![](images/clipboard-225632380.png)
+
+------------------------------------------------------------------------
 
 ### 2. Browse the SDM notebooks on GitHub
 
@@ -32,7 +36,7 @@ Take a look at the notebooks we have on GitHub:
 
 Get a feel for how they're structured and what species or datasets they work with.
 
----
+------------------------------------------------------------------------
 
 ### 3. Try running the GLM notebook
 
@@ -42,7 +46,7 @@ Have a go at working through the GLM (Generalised Linear Model) notebook:
 
 Run through it cell by cell and see what happens. If something doesn't work or feels confusing, that's totally fine — just make a note of it.
 
----
+------------------------------------------------------------------------
 
 ### 4. Try running the Random Forest notebook
 
